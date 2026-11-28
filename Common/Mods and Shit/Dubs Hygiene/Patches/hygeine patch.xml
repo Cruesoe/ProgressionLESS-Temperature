@@ -83,7 +83,6 @@
       <label>Geothermal water heater</label>
     </value>
   </Operation>
-  <!-- Ceiling fans unlock with Air conditioning -->
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ThingDef[defName="CeilingFanS"]/researchPrerequisites</xpath>
     <match Class="PatchOperationReplace">
