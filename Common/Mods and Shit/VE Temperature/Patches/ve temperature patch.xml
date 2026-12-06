@@ -39,7 +39,6 @@
       </researchPrerequisites>
     </value>
   </Operation>
-  <!-- Ceiling fans unlock with Air conditioning -->
   <Operation Class="PatchOperationReplace">
     <xpath>/Defs/ThingDef[defName="VTE_LargeCeilingFan" or defName="VTE_SmallCeilingFan"]/researchPrerequisites</xpath>
     <value>
@@ -48,7 +47,6 @@
       </researchPrerequisites>
     </value>
   </Operation>
-  <!-- HVAC holds the industrial cooler and heater -->
   <Operation Class="PatchOperationReplace">
     <xpath>/Defs/ThingDef[defName="VTE_IndustrialCooler" or defName="VTE_IndustrialHeater"]/researchPrerequisites</xpath>
     <value>
