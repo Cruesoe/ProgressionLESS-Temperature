@@ -7,7 +7,7 @@
     <li IfModActive="OskarPotocki.VFE.Classical">Common/Mods and Shit/VFE Classical</li>
     <li IfModActive="rebuild.cotr.doorsandcorners">Common/Mods and Shit/Rebuild DAC</li>
     <li IfModActive="erin.cottagecollection">Common/Mods and Shit/Erin Cottage Collection</li>
-    <li IfModActive="scpchemfuel.appliances">Common/Mods and Shit/Appliances Expanded</li>
+    <li IfModActive="scpchemfuel.appliances,huxsby.chemfuelappliances">Common/Mods and Shit/Appliances Expanded</li>
     <li IfModActive="VanillaExpanded.HelixienGas">Common/Mods and Shit/VE Helixien Gas</li>
     <li IfModActive="vanillaexpanded.temperature">Common/Mods and Shit/VE Temperature</li>
   </v1.6>
@@ -19,7 +19,7 @@
     <li IfModActive="OskarPotocki.VFE.Classical">Common/Mods and Shit/VFE Classical</li>
     <li IfModActive="rebuild.cotr.doorsandcorners">Common/Mods and Shit/Rebuild DAC</li>
     <li IfModActive="erin.cottagecollection">Common/Mods and Shit/Erin Cottage Collection</li>
-    <li IfModActive="scpchemfuel.appliances">Common/Mods and Shit/Appliances Expanded</li>
+    <li IfModActive="scpchemfuel.appliances,huxsby.chemfuelappliances">Common/Mods and Shit/Appliances Expanded</li>
     <li IfModActive="VanillaExpanded.HelixienGas">Common/Mods and Shit/VE Helixien Gas</li>
     <li IfModActive="vanillaexpanded.temperature">Common/Mods and Shit/VE Temperature</li>
   </v1.7>

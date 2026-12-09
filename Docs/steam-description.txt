@@ -29,7 +29,7 @@ Supports:
 [*]Vanilla Temperature Expanded
 [*]Dubs Bad Hygiene
 [*]Vanilla Helixien Gas Expanded
-[*]Appliances Expanded with Vanilla Chemfuel Expanded
+[*]Appliances Expanded (or its Continued version) with Vanilla Chemfuel Expanded
 [*]Vanilla Factions Expanded - Classical
 [*]ReBuild: Doors and Corners
 [*]Erin's Cottage Collection
